@@ -1,37 +1,45 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Catatan Sederhana
 
-## Getting Started
+Repository untuk eksperimen aplikasi web bernama Catatan Sederhana.
 
-First, run the development server:
+## Status saat ini
+
+Kode pada branch utama yang diperiksa masih berupa scaffold bawaan Next.js. Fitur pencatatan, penyimpanan catatan, pencarian, atau sinkronisasi belum dapat dianggap tersedia hanya berdasarkan nama repository.
+
+## Teknologi
+
+- Next.js 16
+- React 19
+- TypeScript
+- Tailwind CSS 4
+
+## Persyaratan
+
+- Node.js
+- npm
+
+## Menjalankan secara lokal
 
 ```bash
+git clone https://github.com/Christiano167/catatan-sederhana.git
+cd catatan-sederhana
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Buka [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Script
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Perintah | Kegunaan |
+| --- | --- |
+| `npm run dev` | Menjalankan server pengembangan |
+| `npm run build` | Membuat build produksi |
+| `npm run start` | Menjalankan build produksi |
+| `npm run lint` | Menjalankan ESLint |
 
-## Learn More
+## Pengembangan
 
-To learn more about Next.js, take a look at the following resources:
+Halaman utama berada di `src/app/page.tsx`. Gunakan dokumentasi resmi [Next.js](https://nextjs.org/docs) sebagai referensi framework.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+README ini akan diperbarui kembali ketika fitur aplikasi catatan sudah ditentukan dan diimplementasikan.
